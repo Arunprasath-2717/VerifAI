@@ -3,13 +3,13 @@
   "benchmark": "LiveBench 2.0",
   "benchmark_release": "2026-11-06",
   "source_updated_at": "2026-11-11",
-  "retrieved_at": "2026-11-23T13:20:00.357799+00:00",
+  "retrieved_at": "2026-11-30T14:04:40.398358+00:00",
   "source_url": "https://livebench.ai/",
   "data_url": "https://livebench.ai/data/20261106/table.csv",
   "methodology_url": "https://livebench.ai/#/methodology",
   "refresh_policy": "weekly",
   "score_description": "Mean of available LiveBench 2.0 task-suite scores (0–100), weighted only when specified by LiveBench; these are not VerifAI hallucination, citation, or evidence-verification scores.",
-  "total_models": 38,
+  "total_models": 40,
   "models": [
     {
       "id": "gemini-4-neon",
@@ -437,6 +437,23 @@
       "rank": 25
     },
     {
+      "id": "inkling-2-small",
+      "name": "Inkling 2 Small",
+      "organization": "Thinking Machines",
+      "overall_score": 62.8,
+      "suite_scores": {
+        "agentic": 28.8,
+        "design": 65.7,
+        "coding": 78.9,
+        "browser": 37.1,
+        "data_analysis": 78.2,
+        "research": 88.5,
+        "reasoning": 87.1
+      },
+      "suite_coverage": 7,
+      "rank": 26
+    },
+    {
       "id": "qwen3.8-max",
       "name": "Qwen3.8 Max",
       "organization": "Alibaba",
@@ -451,7 +468,7 @@
         "reasoning": 88.2
       },
       "suite_coverage": 7,
-      "rank": 26
+      "rank": 27
     },
     {
       "id": "glm-5.3-flash",
@@ -468,7 +485,7 @@
         "reasoning": 77.6
       },
       "suite_coverage": 7,
-      "rank": 27
+      "rank": 28
     },
     {
       "id": "gpt-6-luna",
@@ -485,7 +502,7 @@
         "reasoning": 81.8
       },
       "suite_coverage": 7,
-      "rank": 28
+      "rank": 29
     },
     {
       "id": "mistral-large-4-0",
@@ -502,7 +519,7 @@
         "reasoning": 85.2
       },
       "suite_coverage": 7,
-      "rank": 29
+      "rank": 30
     },
     {
       "id": "gemini-3.8-flash",
@@ -519,7 +536,24 @@
         "reasoning": 89.3
       },
       "suite_coverage": 7,
-      "rank": 30
+      "rank": 31
+    },
+    {
+      "id": "inkling-2-mini",
+      "name": "Inkling 2 Mini",
+      "organization": "Thinking Machines",
+      "overall_score": 54.9,
+      "suite_scores": {
+        "agentic": 18.9,
+        "design": 73.4,
+        "coding": 59.0,
+        "browser": 35.7,
+        "data_analysis": 71.6,
+        "research": 71.8,
+        "reasoning": 78.9
+      },
+      "suite_coverage": 7,
+      "rank": 32
     },
     {
       "id": "step-5-preview",
@@ -536,7 +570,7 @@
         "reasoning": 83.8
       },
       "suite_coverage": 7,
-      "rank": 31
+      "rank": 33
     },
     {
       "id": "qwen3.8-27b",
@@ -553,7 +587,7 @@
         "reasoning": 80.0
       },
       "suite_coverage": 7,
-      "rank": 32
+      "rank": 34
     },
     {
       "id": "muse-spark-open",
@@ -570,7 +604,7 @@
         "reasoning": 73.7
       },
       "suite_coverage": 7,
-      "rank": 33
+      "rank": 35
     },
     {
       "id": "nemotron-super-vl-3.5",
@@ -587,7 +621,7 @@
         "reasoning": 74.6
       },
       "suite_coverage": 7,
-      "rank": 34
+      "rank": 36
     },
     {
       "id": "smaug-nemotron-3.5-nvfp4",
@@ -604,7 +638,7 @@
         "reasoning": 75.1
       },
       "suite_coverage": 7,
-      "rank": 35
+      "rank": 37
     },
     {
       "id": "nemotron-super-vl-3.5-nvfp4",
@@ -621,7 +655,7 @@
         "reasoning": 71.7
       },
       "suite_coverage": 7,
-      "rank": 36
+      "rank": 38
     },
     {
       "id": "mistral-large-4",
@@ -638,7 +672,7 @@
         "reasoning": 83.9
       },
       "suite_coverage": 7,
-      "rank": 37
+      "rank": 39
     },
     {
       "id": "gemma-4-31b",
@@ -655,7 +689,7 @@
         "reasoning": 68.3
       },
       "suite_coverage": 7,
-      "rank": 38
+      "rank": 40
     }
   ]
 }
