@@ -3,13 +3,13 @@
   "benchmark": "LiveBench 2.0",
   "benchmark_release": "2026-11-06",
   "source_updated_at": "2026-11-11",
-  "retrieved_at": "2026-11-30T14:04:40.398358+00:00",
+  "retrieved_at": "2026-12-07T13:54:49.113314+00:00",
   "source_url": "https://livebench.ai/",
   "data_url": "https://livebench.ai/data/20261106/table.csv",
   "methodology_url": "https://livebench.ai/#/methodology",
   "refresh_policy": "weekly",
   "score_description": "Mean of available LiveBench 2.0 task-suite scores (0–100), weighted only when specified by LiveBench; these are not VerifAI hallucination, citation, or evidence-verification scores.",
-  "total_models": 40,
+  "total_models": 44,
   "models": [
     {
       "id": "gemini-4-neon",
@@ -250,6 +250,23 @@
       "rank": 14
     },
     {
+      "id": "minimax-m4",
+      "name": "MiniMax M4",
+      "organization": "MiniMax",
+      "overall_score": 73.0,
+      "suite_scores": {
+        "agentic": 50.9,
+        "design": 77.3,
+        "coding": 79.3,
+        "browser": 68.5,
+        "data_analysis": 78.8,
+        "research": 86.8,
+        "reasoning": 85.8
+      },
+      "suite_coverage": 7,
+      "rank": 15
+    },
+    {
       "id": "muse-wonder-1.0",
       "name": "Muse Wonder 1.0",
       "organization": "Meta",
@@ -264,7 +281,7 @@
         "reasoning": 90.6
       },
       "suite_coverage": 7,
-      "rank": 15
+      "rank": 16
     },
     {
       "id": "deepseek-v4.1-flash-1017",
@@ -281,7 +298,7 @@
         "reasoning": 89.1
       },
       "suite_coverage": 7,
-      "rank": 16
+      "rank": 17
     },
     {
       "id": "claude-haiku-5.5",
@@ -298,7 +315,7 @@
         "reasoning": 82.4
       },
       "suite_coverage": 7,
-      "rank": 17
+      "rank": 18
     },
     {
       "id": "kimi-k3.1-pro",
@@ -315,7 +332,7 @@
         "reasoning": 91.1
       },
       "suite_coverage": 7,
-      "rank": 18
+      "rank": 19
     },
     {
       "id": "muse-spark-1.3",
@@ -332,7 +349,24 @@
         "reasoning": 89.7
       },
       "suite_coverage": 7,
-      "rank": 19
+      "rank": 20
+    },
+    {
+      "id": "glm-5.4",
+      "name": "GLM-5.4",
+      "organization": "Z.AI",
+      "overall_score": 68.2,
+      "suite_scores": {
+        "agentic": 41.3,
+        "design": 74.2,
+        "coding": 74.5,
+        "browser": 64.5,
+        "data_analysis": 72.2,
+        "research": 86.0,
+        "reasoning": 85.2
+      },
+      "suite_coverage": 7,
+      "rank": 21
     },
     {
       "id": "grok-4.7",
@@ -349,7 +383,7 @@
         "reasoning": 82.7
       },
       "suite_coverage": 7,
-      "rank": 20
+      "rank": 22
     },
     {
       "id": "gpt-5.6-terra",
@@ -366,7 +400,7 @@
         "reasoning": 90.6
       },
       "suite_coverage": 7,
-      "rank": 21
+      "rank": 23
     },
     {
       "id": "mimo-v2.6-pro",
@@ -383,7 +417,7 @@
         "reasoning": 79.6
       },
       "suite_coverage": 7,
-      "rank": 22
+      "rank": 24
     },
     {
       "id": "kimi-k3",
@@ -400,7 +434,7 @@
         "reasoning": 90.7
       },
       "suite_coverage": 7,
-      "rank": 23
+      "rank": 25
     },
     {
       "id": "minimax-m3.1-flash",
@@ -417,7 +451,7 @@
         "reasoning": 82.9
       },
       "suite_coverage": 7,
-      "rank": 24
+      "rank": 26
     },
     {
       "id": "grok-4.6",
@@ -434,7 +468,24 @@
         "reasoning": 91.2
       },
       "suite_coverage": 7,
-      "rank": 25
+      "rank": 27
+    },
+    {
+      "id": "ergo-1.0",
+      "name": "Ergo 1.0",
+      "organization": "Amazon",
+      "overall_score": 63.1,
+      "suite_scores": {
+        "agentic": 43.9,
+        "design": 70.2,
+        "coding": 84.4,
+        "browser": 0.0,
+        "data_analysis": 79.1,
+        "research": 81.7,
+        "reasoning": 87.7
+      },
+      "suite_coverage": 7,
+      "rank": 28
     },
     {
       "id": "inkling-2-small",
@@ -451,7 +502,24 @@
         "reasoning": 87.1
       },
       "suite_coverage": 7,
-      "rank": 26
+      "rank": 29
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "name": "Qwen4-35B-A3B",
+      "organization": "Alibaba",
+      "overall_score": 61.1,
+      "suite_scores": {
+        "agentic": 24.7,
+        "design": 71.1,
+        "coding": 77.8,
+        "browser": 49.9,
+        "data_analysis": 74.2,
+        "research": 77.5,
+        "reasoning": 75.8
+      },
+      "suite_coverage": 7,
+      "rank": 30
     },
     {
       "id": "qwen3.8-max",
@@ -468,7 +536,7 @@
         "reasoning": 88.2
       },
       "suite_coverage": 7,
-      "rank": 27
+      "rank": 31
     },
     {
       "id": "glm-5.3-flash",
@@ -485,7 +553,7 @@
         "reasoning": 77.6
       },
       "suite_coverage": 7,
-      "rank": 28
+      "rank": 32
     },
     {
       "id": "gpt-6-luna",
@@ -502,7 +570,7 @@
         "reasoning": 81.8
       },
       "suite_coverage": 7,
-      "rank": 29
+      "rank": 33
     },
     {
       "id": "mistral-large-4-0",
@@ -519,7 +587,7 @@
         "reasoning": 85.2
       },
       "suite_coverage": 7,
-      "rank": 30
+      "rank": 34
     },
     {
       "id": "gemini-3.8-flash",
@@ -536,7 +604,7 @@
         "reasoning": 89.3
       },
       "suite_coverage": 7,
-      "rank": 31
+      "rank": 35
     },
     {
       "id": "inkling-2-mini",
@@ -553,7 +621,7 @@
         "reasoning": 78.9
       },
       "suite_coverage": 7,
-      "rank": 32
+      "rank": 36
     },
     {
       "id": "step-5-preview",
@@ -570,7 +638,7 @@
         "reasoning": 83.8
       },
       "suite_coverage": 7,
-      "rank": 33
+      "rank": 37
     },
     {
       "id": "qwen3.8-27b",
@@ -587,7 +655,7 @@
         "reasoning": 80.0
       },
       "suite_coverage": 7,
-      "rank": 34
+      "rank": 38
     },
     {
       "id": "muse-spark-open",
@@ -604,7 +672,7 @@
         "reasoning": 73.7
       },
       "suite_coverage": 7,
-      "rank": 35
+      "rank": 39
     },
     {
       "id": "nemotron-super-vl-3.5",
@@ -621,7 +689,7 @@
         "reasoning": 74.6
       },
       "suite_coverage": 7,
-      "rank": 36
+      "rank": 40
     },
     {
       "id": "smaug-nemotron-3.5-nvfp4",
@@ -638,7 +706,7 @@
         "reasoning": 75.1
       },
       "suite_coverage": 7,
-      "rank": 37
+      "rank": 41
     },
     {
       "id": "nemotron-super-vl-3.5-nvfp4",
@@ -655,7 +723,7 @@
         "reasoning": 71.7
       },
       "suite_coverage": 7,
-      "rank": 38
+      "rank": 42
     },
     {
       "id": "mistral-large-4",
@@ -672,7 +740,7 @@
         "reasoning": 83.9
       },
       "suite_coverage": 7,
-      "rank": 39
+      "rank": 43
     },
     {
       "id": "gemma-4-31b",
@@ -689,7 +757,7 @@
         "reasoning": 68.3
       },
       "suite_coverage": 7,
-      "rank": 40
+      "rank": 44
     }
   ]
 }
