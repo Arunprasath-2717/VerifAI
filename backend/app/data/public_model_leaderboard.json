@@ -3,13 +3,13 @@
   "benchmark": "LiveBench 2.0",
   "benchmark_release": "2026-11-06",
   "source_updated_at": "2026-11-11",
-  "retrieved_at": "2026-12-07T13:54:49.113314+00:00",
+  "retrieved_at": "2026-12-14T19:45:17.558638+00:00",
   "source_url": "https://livebench.ai/",
   "data_url": "https://livebench.ai/data/20261106/table.csv",
   "methodology_url": "https://livebench.ai/#/methodology",
   "refresh_policy": "weekly",
   "score_description": "Mean of available LiveBench 2.0 task-suite scores (0–100), weighted only when specified by LiveBench; these are not VerifAI hallucination, citation, or evidence-verification scores.",
-  "total_models": 44,
+  "total_models": 46,
   "models": [
     {
       "id": "gemini-4-neon",
@@ -29,6 +29,23 @@
       "rank": 1
     },
     {
+      "id": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "organization": "OpenAI",
+      "overall_score": 85.0,
+      "suite_scores": {
+        "agentic": 74.4,
+        "design": 84.3,
+        "coding": 89.1,
+        "browser": 96.6,
+        "data_analysis": 82.9,
+        "research": 86.8,
+        "reasoning": 90.1
+      },
+      "suite_coverage": 7,
+      "rank": 2
+    },
+    {
       "id": "claude-fable-5.2",
       "name": "Claude Fable 5.2 (xhigh)",
       "organization": "Anthropic",
@@ -43,7 +60,7 @@
         "reasoning": 88.8
       },
       "suite_coverage": 7,
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "gpt-6.2-astra",
@@ -60,7 +77,7 @@
         "reasoning": 91.6
       },
       "suite_coverage": 7,
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "gpt-6-astra",
@@ -77,7 +94,7 @@
         "reasoning": 92.7
       },
       "suite_coverage": 7,
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "claude-fable-5.1",
@@ -94,7 +111,7 @@
         "reasoning": 91.7
       },
       "suite_coverage": 7,
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "claude-opus-5.5",
@@ -111,7 +128,7 @@
         "reasoning": 92.2
       },
       "suite_coverage": 7,
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "gemini-4-carbon",
@@ -128,7 +145,7 @@
         "reasoning": 90.6
       },
       "suite_coverage": 7,
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "gpt-6.1-sol",
@@ -145,7 +162,7 @@
         "reasoning": 92.6
       },
       "suite_coverage": 7,
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "gpt-6.2-sol",
@@ -162,7 +179,7 @@
         "reasoning": 90.6
       },
       "suite_coverage": 7,
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "gpt-6.1-terra",
@@ -179,7 +196,7 @@
         "reasoning": 88.7
       },
       "suite_coverage": 7,
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "gemini-4-argon",
@@ -196,7 +213,7 @@
         "reasoning": 95.1
       },
       "suite_coverage": 7,
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "gemini-4-hydrogen",
@@ -213,7 +230,7 @@
         "reasoning": 88.6
       },
       "suite_coverage": 7,
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "claude-sonnet-5.5",
@@ -230,7 +247,7 @@
         "reasoning": 91.6
       },
       "suite_coverage": 7,
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "qwen4-max",
@@ -247,7 +264,7 @@
         "reasoning": 92.2
       },
       "suite_coverage": 7,
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "minimax-m4",
@@ -264,7 +281,7 @@
         "reasoning": 85.8
       },
       "suite_coverage": 7,
-      "rank": 15
+      "rank": 16
     },
     {
       "id": "muse-wonder-1.0",
@@ -281,7 +298,7 @@
         "reasoning": 90.6
       },
       "suite_coverage": 7,
-      "rank": 16
+      "rank": 17
     },
     {
       "id": "deepseek-v4.1-flash-1017",
@@ -298,7 +315,24 @@
         "reasoning": 89.1
       },
       "suite_coverage": 7,
-      "rank": 17
+      "rank": 18
+    },
+    {
+      "id": "muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "organization": "Meta",
+      "overall_score": 69.9,
+      "suite_scores": {
+        "agentic": 40.1,
+        "design": 70.8,
+        "coding": 78.2,
+        "browser": 63.7,
+        "data_analysis": 80.0,
+        "research": 90.9,
+        "reasoning": 90.6
+      },
+      "suite_coverage": 7,
+      "rank": 19
     },
     {
       "id": "claude-haiku-5.5",
@@ -315,7 +349,7 @@
         "reasoning": 82.4
       },
       "suite_coverage": 7,
-      "rank": 18
+      "rank": 20
     },
     {
       "id": "kimi-k3.1-pro",
@@ -332,7 +366,7 @@
         "reasoning": 91.1
       },
       "suite_coverage": 7,
-      "rank": 19
+      "rank": 21
     },
     {
       "id": "muse-spark-1.3",
@@ -349,7 +383,7 @@
         "reasoning": 89.7
       },
       "suite_coverage": 7,
-      "rank": 20
+      "rank": 22
     },
     {
       "id": "glm-5.4",
@@ -366,7 +400,7 @@
         "reasoning": 85.2
       },
       "suite_coverage": 7,
-      "rank": 21
+      "rank": 23
     },
     {
       "id": "grok-4.7",
@@ -383,7 +417,7 @@
         "reasoning": 82.7
       },
       "suite_coverage": 7,
-      "rank": 22
+      "rank": 24
     },
     {
       "id": "gpt-5.6-terra",
@@ -400,7 +434,7 @@
         "reasoning": 90.6
       },
       "suite_coverage": 7,
-      "rank": 23
+      "rank": 25
     },
     {
       "id": "mimo-v2.6-pro",
@@ -417,7 +451,7 @@
         "reasoning": 79.6
       },
       "suite_coverage": 7,
-      "rank": 24
+      "rank": 26
     },
     {
       "id": "kimi-k3",
@@ -434,7 +468,7 @@
         "reasoning": 90.7
       },
       "suite_coverage": 7,
-      "rank": 25
+      "rank": 27
     },
     {
       "id": "minimax-m3.1-flash",
@@ -451,7 +485,7 @@
         "reasoning": 82.9
       },
       "suite_coverage": 7,
-      "rank": 26
+      "rank": 28
     },
     {
       "id": "grok-4.6",
@@ -468,7 +502,7 @@
         "reasoning": 91.2
       },
       "suite_coverage": 7,
-      "rank": 27
+      "rank": 29
     },
     {
       "id": "ergo-1.0",
@@ -485,7 +519,7 @@
         "reasoning": 87.7
       },
       "suite_coverage": 7,
-      "rank": 28
+      "rank": 30
     },
     {
       "id": "inkling-2-small",
@@ -502,7 +536,7 @@
         "reasoning": 87.1
       },
       "suite_coverage": 7,
-      "rank": 29
+      "rank": 31
     },
     {
       "id": "qwen4-35b-a3b",
@@ -519,7 +553,7 @@
         "reasoning": 75.8
       },
       "suite_coverage": 7,
-      "rank": 30
+      "rank": 32
     },
     {
       "id": "qwen3.8-max",
@@ -536,7 +570,7 @@
         "reasoning": 88.2
       },
       "suite_coverage": 7,
-      "rank": 31
+      "rank": 33
     },
     {
       "id": "glm-5.3-flash",
@@ -553,7 +587,7 @@
         "reasoning": 77.6
       },
       "suite_coverage": 7,
-      "rank": 32
+      "rank": 34
     },
     {
       "id": "gpt-6-luna",
@@ -570,7 +604,7 @@
         "reasoning": 81.8
       },
       "suite_coverage": 7,
-      "rank": 33
+      "rank": 35
     },
     {
       "id": "mistral-large-4-0",
@@ -587,7 +621,7 @@
         "reasoning": 85.2
       },
       "suite_coverage": 7,
-      "rank": 34
+      "rank": 36
     },
     {
       "id": "gemini-3.8-flash",
@@ -604,7 +638,7 @@
         "reasoning": 89.3
       },
       "suite_coverage": 7,
-      "rank": 35
+      "rank": 37
     },
     {
       "id": "inkling-2-mini",
@@ -621,7 +655,7 @@
         "reasoning": 78.9
       },
       "suite_coverage": 7,
-      "rank": 36
+      "rank": 38
     },
     {
       "id": "step-5-preview",
@@ -638,7 +672,7 @@
         "reasoning": 83.8
       },
       "suite_coverage": 7,
-      "rank": 37
+      "rank": 39
     },
     {
       "id": "qwen3.8-27b",
@@ -655,7 +689,7 @@
         "reasoning": 80.0
       },
       "suite_coverage": 7,
-      "rank": 38
+      "rank": 40
     },
     {
       "id": "muse-spark-open",
@@ -672,7 +706,7 @@
         "reasoning": 73.7
       },
       "suite_coverage": 7,
-      "rank": 39
+      "rank": 41
     },
     {
       "id": "nemotron-super-vl-3.5",
@@ -689,7 +723,7 @@
         "reasoning": 74.6
       },
       "suite_coverage": 7,
-      "rank": 40
+      "rank": 42
     },
     {
       "id": "smaug-nemotron-3.5-nvfp4",
@@ -706,7 +740,7 @@
         "reasoning": 75.1
       },
       "suite_coverage": 7,
-      "rank": 41
+      "rank": 43
     },
     {
       "id": "nemotron-super-vl-3.5-nvfp4",
@@ -723,7 +757,7 @@
         "reasoning": 71.7
       },
       "suite_coverage": 7,
-      "rank": 42
+      "rank": 44
     },
     {
       "id": "mistral-large-4",
@@ -740,7 +774,7 @@
         "reasoning": 83.9
       },
       "suite_coverage": 7,
-      "rank": 43
+      "rank": 45
     },
     {
       "id": "gemma-4-31b",
@@ -757,7 +791,7 @@
         "reasoning": 68.3
       },
       "suite_coverage": 7,
-      "rank": 44
+      "rank": 46
     }
   ]
 }
